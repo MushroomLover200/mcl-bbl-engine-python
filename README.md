@@ -3,6 +3,8 @@ A Python package for automating and scraping Malayan Colleges Laguna's Blackboar
 
 This is a direct port of the original Node.js `mcl-bbl-engine`.
 
+Also... fully AI generated (ported from the original nodejs version)... basically.... slop....
+
 ## Prerequisites
 * Python 3.7+
 
@@ -10,7 +12,7 @@ This is a direct port of the original Node.js `mcl-bbl-engine`.
 It is recommended to use a virtual environment.
 
 ```bash
-python3 -m venv venv
+python3 -m venv venvx
 source venv/bin/activate
 pip install .
 ```
