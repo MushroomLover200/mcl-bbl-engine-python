@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcl-bbl-engine"
+version = "1.0.0"
+description = "A Python package for automating/scraping Malayan Colleges Laguna's Blackboard LMS"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [
+    { name = "Fredrick Neil Erispe" }
+]
+dependencies = [
+    "requests",
+    "pytz"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/MushroomLover200/mcl-bbl-engine-python"
